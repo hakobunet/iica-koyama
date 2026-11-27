@@ -18,6 +18,8 @@ graph TD
         B1["Git & GitHub<br>10/01・10/08"] --> B2["Docker<br>10/08"] --> B3["Laravel MVC<br>10/15"]
         B3 --> B4["Todo CRUD<br>10/15–10/29"] --> B5["Enhancing the Todo App<br>11/05・11/12"]
         B5 --> B6["Student Management App<br>11/19–12/10"]
+        B6 --> B7["Following Requests with Logs<br>12/18–Extra 2"]
+        B7 --> B8["Returning Only Data<br>Intro to JSON & APIs<br>Extra 3–Extra 6"]
     end
     A3 --> B1
 ```
@@ -58,5 +60,13 @@ Pages to check when you get stuck
 | 11/26 | [Student Management 3: Login](後期/20261126/20261126_資料_1.md) | |
 | 12/03 | [Student Management 4: Relationships](後期/20261203/20261203_資料_1.md) | |
 | 12/10 | [Student Management 5: Teacher Registration](後期/20261210/20261210_資料_1.md) | |
+| 12/18 | [Following Requests 1: Opening the List](後期/20261218/20261218_資料_1.md) | [[Important] How to Output Logs](後期/20261022/【重要】ログの出し方.md) |
+| 12/25 | [Following Requests 2: Submitting a Form](後期/20261225/20261225_資料_1.md) | |
+| Extra 1 | [Following Requests 3: Requests That Get Stopped](後期/予備1/予備1_資料_1.md) | |
+| Extra 2 | [Finding Bugs with Logs (Drill)](後期/予備2/予備2_資料_1.md) | |
+| Extra 3 | [Returning Only Data 1: What Is JSON?](後期/予備3/予備3_資料_1.md) | |
+| Extra 4 | [Returning Only Data 2: Receiving It with JavaScript](後期/予備4/予備4_資料_1.md) | |
+| Extra 5 | [Returning Only Data 3: Sending JSON to Add Data](後期/予備5/予備5_資料_1.md) | |
+| Extra 6 | [First-Year Wrap-Up: From Page-Based Apps to APIs](後期/予備6/予備6_資料_1.md) | |
 
 Available anytime: [Key Command List](後期/重要コマンド一覧.md)

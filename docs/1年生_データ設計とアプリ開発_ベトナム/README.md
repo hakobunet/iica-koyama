@@ -18,6 +18,8 @@ graph TD
         B1["Git・GitHub<br>10/01・10/08"] --> B2["Docker<br>10/08"] --> B3["MVC trong Laravel<br>10/15"]
         B3 --> B4["CRUD cho Todo<br>10/15〜10/29"] --> B5["Phát triển thêm Todo<br>11/05・11/12"]
         B5 --> B6["Ứng dụng quản lý học sinh<br>11/19〜12/10"]
+        B6 --> B7["Theo dõi giao tiếp bằng log<br>12/18〜Dự phòng 2"]
+        B7 --> B8["Chỉ trả về dữ liệu<br>Bước đầu với JSON・API<br>Dự phòng 3〜Dự phòng 6"]
     end
     A3 --> B1
 ```
@@ -58,5 +60,13 @@ Các trang nên xem khi gặp khó khăn
 | 11/26 | [Quản lý học sinh ③ Đăng nhập](後期/20261126/20261126_資料_1.md) | |
 | 12/03 | [Quản lý học sinh ④ Quan hệ (Relation)](後期/20261203/20261203_資料_1.md) | |
 | 12/10 | [Quản lý học sinh ⑤ Đăng ký giáo viên mới](後期/20261210/20261210_資料_1.md) | |
+| 12/18 | [Cùng theo dõi giao tiếp ① Khi mở danh sách](後期/20261218/20261218_資料_1.md) | [[Quan trọng] Cách xuất log](後期/20261022/【重要】ログの出し方.md) |
+| 12/25 | [Cùng theo dõi giao tiếp ② Khi gửi form](後期/20261225/20261225_資料_1.md) | |
+| Dự phòng 1 | [Cùng theo dõi giao tiếp ③ Giao tiếp bị chặn](後期/予備1/予備1_資料_1.md) | |
+| Dự phòng 2 | [Cùng tìm lỗi bằng log (bài luyện tập)](後期/予備2/予備2_資料_1.md) | |
+| Dự phòng 3 | [Cùng chỉ trả về dữ liệu ① JSON là gì?](後期/予備3/予備3_資料_1.md) | |
+| Dự phòng 4 | [Cùng chỉ trả về dữ liệu ② Nhận bằng JavaScript](後期/予備4/予備4_資料_1.md) | |
+| Dự phòng 5 | [Cùng chỉ trả về dữ liệu ③ Gửi bằng JSON để thêm](後期/予備5/予備5_資料_1.md) | |
+| Dự phòng 6 | [Tổng kết năm 1 — Từ ứng dụng có màn hình đến API](後期/予備6/予備6_資料_1.md) | |
 
 Trang có thể dùng bất cứ lúc nào: [Danh sách các lệnh quan trọng](後期/重要コマンド一覧.md)
